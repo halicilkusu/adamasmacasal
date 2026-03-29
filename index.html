@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Harf Tahmin Oyunu</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #f4f4f4;
+      padding: 40px;
+    }
+
+    #word {
+      font-size: 2em;
+      letter-spacing: 10px;
+      margin-bottom: 20px;
+    }
+
+    #wrongLetters {
+      color: red;
+      margin: 10px 0;
+    }
+
+    #keyboard button {
+      margin: 4px;
+      padding: 10px 15px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    #message {
+      font-size: 1.3em;
+      margin-top: 20px;
+    }
+
+    #restart {
+      margin-top: 20px;
+      padding: 10px 15px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎯 Harf Tahmin Oyunu</h1>
+  <div id="word">_ _ _ _</div>
+  <canvas id="hangmanCanvas" width="200" height="250" style="margin: 20px auto; background: #fff; border-radius: 10px;"></canvas>
+
+  <div id="wrongLetters">Hatalı Harfler: </div>
+
+  <div id="keyboard"></div>
+
+  <div id="message"></div>
+  <button id="restart" onclick="restartGame()">Yeniden Başla</button>
+
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+  
+</body>
+</html>
